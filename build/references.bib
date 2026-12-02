@@ -695,6 +695,30 @@ such as medicine and law.},
   year = {2026}
 }
 
+@inproceedings{brugger2025prompting,
+  author = {Jannis Brugger and Viktor Pfanschilling and David Richter and Mira Mezini and Stefan Kramer},
+  booktitle = {Proceedings of the International Conference on Discovery Science (DS 2025), LNCS (LNAI) vol. 16090},
+  crossref = {https://github.com/kramerlab/RED_Residuals_For_Equation_Discovery},
+  doi = {10.1007/978-3-032-05461-6_7},
+  keywords = {Equation Discovery, Symbolic Regression, Disentanglement of Equations},
+  note = {Neural-guided equation discovery systems use a data set as prompt and predict an equation that describes the data set without extensive search. However, if the equation does not meet the user's expectations, there are few options for getting other equation suggestions without intensive work with the system. To fill this gap, we propose Residuals for Equation Discovery (RED), a post-processing method that improves a given equation in a targeted manner, based on its residuals. By parsing the initial equation to a syntax tree, we can use node-based calculation rules to compute the residual for each subequation of the initial equation. It is then possible to use this residual as new target variable in the original data set and generate a new prompt. If, with the new prompt, the equation discovery system suggests a subequation better than the old subequation on a validation set, we replace the latter by the former. RED is usable with any equation discovery system, is fast to calculate, and is easy to extend for new mathematical operations. In experiments on 53 equations from the Feynman benchmark, we show that it not only helps to improve all tested neural-guided systems, but also all tested classical genetic programming systems.},
+  pages = {97--112},
+  publisher = {Springer},
+  title = {Prompting Neural-Guided Equation Discovery Based on Residuals},
+  url = {https://link.springer.com/chapter/10.1007/978-3-032-05461-6_7},
+  year = {2025}
+}
+
+@inproceedings{brugger2024residuals,
+  author = {Jannis Brugger and Viktor Pfanschilling and Mira Mezini and Stefan Kramer},
+  booktitle = {Proceedings of the Discovery Science Late Breaking Contributions 2024 (DS-LB), CEUR Workshop Proceedings Vol. 3928},
+  keywords = {AI for Science, Equation Discovery, Decomposition},
+  note = {Residuals for equation discovery (RED) is a simple, universal, yet effective way to improve pre-trained equation discovery systems by disentangling the original problem into simpler problems. Based on an initial equation, we compute for a subequation the residual that this subequation should have yielded so that the entire formula predicts the output correctly. By parsing the initial equation to a syntax tree, we can use node-based calculation rules to compute the residual for each subequation of the initial equation. Using this residual as new target values, the equation discovery system predicts a new subequation, which can be merged with the initial equation. We show the advantage of using residuals for equations from the Feynman benchmark.},
+  title = {Residuals for Equation Discovery},
+  url = {https://ceur-ws.org/Vol-3928/paper_177.pdf},
+  year = {2024}
+}
+
 @inproceedings{turan2025icml,
   author = {Berkant Turan and Suhrab Asadulla and David Steinmann and Wolfgang Stammer and Sebastian Pokutta},
   booktitle = {Working Notes of the Actionable Interpretability Workshop (at ICML 2025)},
@@ -2705,11 +2729,12 @@ n data points can be phrased as a monotone submodular optimisation problem which
 @inproceedings{ameli2022aiai,
   author = {Mina Ameli and Viktor Pfanschilling and Anar Amirli and Wolfgang Maaß and Kristian Kersting},
   booktitle = {Proceedings of the 18th International Conference on Artificial Intelligence Applications and Innovations (AIAI)},
-  keywords = {Anomalie localization, XAI, Multi-Sensor Data, Multivariate time-series},
+  doi = {10.1007/978-3-031-08333-4_41},
+  keywords = {Anomaly Localization, XAI, Multi-Sensor Data, Multivariate time-series},
   note = {Multivariate and Multi-sensor data acquisition for the purpose of device monitoring had a significant impact on recent research in Anomaly Detection. Despite the wide range of anomaly detection approaches, localization of detected anomalies in multivariate and Multi-sensor time-series data remains a challenge. Interpretation and anomaly attribution is critical and could improve the analysis and decision-making for many applications. With anomaly attribution, explanations can be leveraged to understand, on a per-anomaly basis, which sensors cause the root of anomaly and which features are the most important in causing an anomaly. To this end, we propose using saliency-based Explainable-AI approaches to localize the essential sensors responsible for anomalies in an unsupervised manner. While most Explainable AI methods are considered as interpreters of AI models, we show for the first time that Saliency Explainable AI can be utilized in Multi-sensor Anomaly localization applications. Our approach is demonstrated for localizing the detected anomalies in an unsupervised multi-sensor setup, and the experiments show promising results. We evaluate and compare different classes of saliency explainable AI approach on the Server Machine Data (SMD) Dataset and compared the results with the state-of-the-art OmniAnomaly Localization approach. The results of our empirical analysis demonstrate a promising performance.},
   pages = {507--519},
-  pdf = {./papers/lang2022diff-sampling-spns.pdf},
   title = {Unsupervised Multi-sensor Anomaly Localization with Explainable AI},
+  url = {https://link.springer.com/chapter/10.1007/978-3-031-08333-4_41},
   year = {2022}
 }
 
