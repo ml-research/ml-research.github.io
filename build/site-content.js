@@ -142,6 +142,7 @@ window.AIML_SITE_CONTENT = {
         { "id": "gsudhakaran", "name": "Gopika Sudhakaran", "role": "PhD Candidate", "focus": "Responsible AI" },
         { "id": "ssztwiertnia", "name": "Sebastian Sztwiertnia", "role": "PhD Candidate", "focus": "Large Language Model Alignment & Explainability" },
         { "id": "fventola", "name": "Fabrizio Ventola", "role": "PhD Candidate", "focus": "Tractable probabilistic modeling" },
+        { "id": "ewendt", "name": "Elias Wendt", "role": "PhD Candidate", "focus": "Causal AI" },
         { "id": "mwillig", "name": "Moritz Willig", "role": "PhD Candidate", "focus": "Causal AI" },
         { "id": "twoydt", "name": "Tim Woydt", "role": "PhD Candidate", "focus": "Causal & Interactive AI" },
         { "id": "awuest", "name": "Antonia Wüst", "role": "PhD Candidate", "focus": "Neuro-Symbolic AI" },
