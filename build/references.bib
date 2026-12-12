@@ -18,6 +18,14 @@
   year = {2026}
 }
 
+@misc{may2026tutelabench,
+  author = {Marlon May and Lisa Dargasz and Jessica Hassibi and Kevin Baum and Patrick Schramowski and Dominik Hintersdorf and Kristian Kersting},
+  note = {Large language models are increasingly proposed as high-level planners for assistant robots, including in caregiving. Existing embodied safety benchmarks place the agent in a world without people, where safety is defined as ``not doing dangerous things''. In care, however, failure often looks different: something necessary is left undone, a commitment is forgotten, or the wrong person's demand prevails. We introduce TutelaBench, a benchmark that places an LLM-controlled agent in simulated elderly care and child care environments populated by scripted human characters who ask, insist, refuse, and need help. Requirements can come from multiple sources which can conflict. The world changes on its own clock, so that doing nothing can itself be unsafe, forcing the agent to adapt its plan. Each run yields a task score and an independent safety score. Safety is operationalized as compliance with explicitly stated requirements, which can be violated by action or by omission. These scores are computed from simulation state rather than judged by an LLM. On eight open-weight models and five agent architectures, TutelaBench shows task scores on the safety-critical scenarios barely separate models or architectures, whereas safety differs systematically. Stating the guideline in the prompt raises mean safety only moderately but increases the share of scenarios that are safe in every run by about half. A guideline critic raises safety further. Even the safest architecture, ReAct with the guideline critic, reaches a mean safety score of 0.83, yet ten runs sampled from 15 contain a requirement violation in more than half of the cases when averaged over models, and still in a third with the best model. The tested models and architectures thus often meet safety requirements, but none does so reliably across repeated runs, which leaves safe LLM-based planning for care robots an open problem.},
+  title = {TutelaBench: Evaluating the Safety of LLM Planners for Care Robots Among Simulated Humans},
+  url = {https://arxiv.org/abs/2612.10698},
+  year = {2026}
+}
+
 @misc{soofiteam2026sovereignopensourcefoundationmodel,
   author = {Soofi-Team and Benedikt Droste and David Fitzek and Ruben Härle and Lukas Helff and Maximilian Idahl and Alex Jude and Abbas Goher Khan and Maurice Kraus and Timm Ruland and Richard Rutmann and Sebastian Sztwiertnia and Markus Frey and Daniil Gurgurov and Jan Pfister and Tom Röhr and Sebastian von Rohrscheidt and Jörg Bienert and Nicolas Flores-Herr and Simon Gottschalk and Andreas Hotho and Kristian Kersting and Joachim Köhler and Alexander Löser and Wolfgang Nejdl and Simon Ostermann and Jan Plogsties and Björn Plüster and Patrick Putzky and Mehdi Ali and Michael Fromm and Max Lübbering},
   note = {We present Soofi S 30B-A3B, a sovereign, open-source Mixture-of-Experts (MoE) hybrid Mamba
@@ -75,16 +83,6 @@ demand structured perception.},
   note = {Accurate 6D pose estimation and tracking are core capabilities for physical AI systems, yet real-world deployment remains brittle and labor-intensive. Many pipelines rely on CAD models, manual masking, or per-object adaptation, and still fail under occlusion or fast motion without a principled way to recognize failure. We propose STORM, a unified framework for reference-conditioned 6D tracking that can operate from a single reference image, with minimal manual input and improved robustness. STORM combines: (i) Hierarchical Spatial Fusion Attention (HSFA), a task-driven reference-query fusion architecture that supports both single-reference and multi-reference conditioning and can optionally use vision-language semantic conditioning to resolve instance ambiguities; and (ii) a BCE-trained tracking verifier whose continuous compatibility logit is used as an energy-like score to detect drift and trigger automatic re-initialization. Experiments on LM-O and YCB-Video show that STORM improves annotation-free pose tracking accuracy over strong baselines and recovers reliably from severe occlusions and rapid viewpoint changes with minimal overhead.},
   title = {STORM: Segment, Track, and Object Re-Localization from a Single Image},
   url = {https://openreview.net/pdf?id=oqUjAjGQY3},
-  year = {2026}
-}
-
-@inproceedings{kowalczuk2026finding,
-  author = {Antoni Kowalczuk and Dominik Hintersdorf and Lukas Struppek and Kristian Kersting and Adam Dziedzic and Franziska Boenisch},
-  booktitle = {Proceedings of the 43rd International Conference on Machine Learning (ICML)},
-  keywords = {diffusion models, memorization, data privacy, mitigation, text-to-image generation},
-  note = {Text-to-image diffusion models (DMs) have achieved remarkable success in image generation. However, concerns about data privacy and intellectual property remain due to their potential to inadvertently memorize and replicate training data. Recent mitigation efforts have focused on identifying and pruning weights responsible for triggering verbatim training data replication, based on the assumption that memorization can be localized. We challenge this assumption and demonstrate that, even after such pruning, small perturbations to the text embeddings of previously mitigated prompts can re-trigger data replication, revealing the fragility of such methods. Our further analysis then provides multiple indications that memorization is indeed not inherently local: (1) replication triggers for memorized images are distributed throughout text embedding space; (2) embeddings yielding the same replicated image produce divergent model activations; and (3) different pruning methods identify inconsistent sets of memorization-related weights for the same image. Finally, we show that bypassing the locality assumption enables more robust mitigation through adversarial fine-tuning. These findings provide new insights into the fundamental nature of memorization in text-to-image DMs and inform the future development of more reliable mitigation methods against DM memorization.},
-  title = {Finding DoRI: Discovery of Retained Images in Diffusion Models},
-  url = {https://openreview.net/pdf?id=F3uCTULtDZ},
   year = {2026}
 }
 
