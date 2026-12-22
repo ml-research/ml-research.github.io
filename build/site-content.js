@@ -145,6 +145,7 @@ window.AIML_SITE_CONTENT = {
         { "id": "fventola", "name": "Fabrizio Ventola", "role": "PhD Candidate", "focus": "Tractable probabilistic modeling" },
         { "id": "ewendt", "name": "Elias Wendt", "role": "PhD Candidate", "focus": "Causal AI" },
         { "id": "mwillig", "name": "Moritz Willig", "role": "PhD Candidate", "focus": "Causal AI" },
+        { "id": "ntagliapietra", "name": "Nicholas Tagliapietra", "role": "PhD Candidate", "focus": "Causal AI" },
         { "id": "twoydt", "name": "Tim Woydt", "role": "PhD Candidate", "focus": "Causal Knowledge Modelling" },
         { "id": "awuest", "name": "Antonia Wüst", "role": "PhD Candidate", "focus": "Neuro-Symbolic AI" },
         { "id": "zye", "name": "Zihan Ye", "role": "PhD Candidate", "focus": "Reinforcement Learning and Neuro-Symbolic AI" },
