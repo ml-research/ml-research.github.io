@@ -18,15 +18,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
-          python-version: '3.11'
+          python-version: '3.15'
 
       - name: Install dependencies
-        run: python -m pip install 'bibtexparser==1.4.3'
+        run: python -m pip install 'bibtexparser==1.4.4'
 
       - name: Regenerate publications data
         run: python scripts/generate_publications_json.py

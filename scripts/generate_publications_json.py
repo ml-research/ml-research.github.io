@@ -10,7 +10,7 @@ try:
 except ImportError as exc:
     raise SystemExit(
         "Missing or incompatible bibtexparser. Install with \n\n"
-        "    python -m pip install 'bibtexparser==1.4.3'\n"
+        "    python -m pip install 'bibtexparser==1.4.4'\n"
     ) from exc
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
