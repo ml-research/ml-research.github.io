@@ -3,13 +3,13 @@
     "cite": "tagliapietrabusch2026xwhyl",
     "title": "xWhyL: Causal Interactive Learning",
     "authors": [
-      "Tagliapietra, Nicholas",
-      "Busch, Florian Peter",
-      "Willig, Moritz",
-      "Zečević, Matej",
-      "Halilaj, Lavdim",
-      "Luettin, Juergen",
-      "Kersting, Kristian"
+      "Nicholas Tagliapietra",
+      "Florian Peter Busch",
+      "Moritz Willig",
+      "Matej Zečević",
+      "Lavdim Halilaj",
+      "Juergen Luettin",
+      "Kristian Kersting"
     ],
     "year": "2026",
     "yearDisplay": "2026",
@@ -28,17 +28,17 @@
     "image": "./images/aiml2020small.png",
     "topics": [],
     "topicsNormalized": [],
-    "bibtex": "@inproceedings{tagliapietrabusch2026xwhyl,\n  author = {Tagliapietra, Nicholas and Busch, Florian Peter and Willig, Moritz and Zečević, Matej and Halilaj, Lavdim and Luettin, Juergen and Kersting, Kristian},\n  booktitle = {Advances in Neural Information Processing Systems},\n  note = {Explanations are central to causal reasoning, and cognitive science has long established that the human drive to explain is itself a mechanism for learning about causality. Despite this, learning from those abductive signals is largely ignored in artificial intelligence. While explainable AI (XAI) increasingly draws on causal models to generate explanations, the converse direction about what explanations can do for causality remains largely unexplored. To fill this gap, we propose xWhyL, a formal framework connecting causality and XAI by learning causal models from explanations. We develop a mathematical theory that translates explanations into a learning signal complementary to observational data, and demonstrate how it enables overcoming the limits of observational causal discovery. As explanations can be derived from incorrect beliefs and clash with data, a tension we call the Causal Tug-of-War, we prove conditions under which our framework rejects misspecified explanations rather than absorbing them. Our practical instantiation, Causal Interactive Learning (CIL), shows how expert explanations can efficiently support causal discovery and distinguish correct from incorrect explanations.},\n  title = {xWhyL: Causal Interactive Learning},\n  url = {https://arxiv.org/abs/2609.26037},\n  year = {2026}\n}",
+    "bibtex": "@inproceedings{tagliapietrabusch2026xwhyl,\n  author = {Nicholas Tagliapietra and Florian Peter Busch and Moritz Willig and Matej Zečević and Lavdim Halilaj and Juergen Luettin and Kristian Kersting},\n  booktitle = {Advances in Neural Information Processing Systems},\n  note = {Explanations are central to causal reasoning, and cognitive science has long established that the human drive to explain is itself a mechanism for learning about causality. Despite this, learning from those abductive signals is largely ignored in artificial intelligence. While explainable AI (XAI) increasingly draws on causal models to generate explanations, the converse direction about what explanations can do for causality remains largely unexplored. To fill this gap, we propose xWhyL, a formal framework connecting causality and XAI by learning causal models from explanations. We develop a mathematical theory that translates explanations into a learning signal complementary to observational data, and demonstrate how it enables overcoming the limits of observational causal discovery. As explanations can be derived from incorrect beliefs and clash with data, a tension we call the Causal Tug-of-War, we prove conditions under which our framework rejects misspecified explanations rather than absorbing them. Our practical instantiation, Causal Interactive Learning (CIL), shows how expert explanations can efficiently support causal discovery and distinguish correct from incorrect explanations.},\n  title = {xWhyL: Causal Interactive Learning},\n  url = {https://arxiv.org/abs/2609.26037},\n  year = {2026}\n}",
     "position": 0
   },
   {
     "cite": "tagliapietraensinger2026causal",
     "title": "Causal Structure Learning for Dynamical Systems with Theoretical Score Analysis",
     "authors": [
-      "Tagliapietra, Nicholas",
-      "Ensinger, Katharina",
-      "Zimmer, Christoph",
-      "Mian, Osman"
+      "Nicholas Tagliapietra",
+      "Katharina Ensinger",
+      "Christoph Zimmer",
+      "Osman Mian"
     ],
     "year": "2026",
     "yearDisplay": "2026",
@@ -57,18 +57,18 @@
     "image": "./images/aiml2020small.png",
     "topics": [],
     "topicsNormalized": [],
-    "bibtex": "@inproceedings{tagliapietraensinger2026causal,\n  author = {Tagliapietra, Nicholas and Ensinger, Katharina and Zimmer, Christoph and Mian, Osman},\n  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},\n  note = {Real world systems evolve in continuous-time according to their underlying causal relationships, yet their dynamics are often unknown. Existing approaches to learning such dynamics typically either discretize time—leading to poor performance on irregularly sampled data—or ignore the underlying causality. We propose CaDYT, a novel method for causal discovery on dynamical systems addressing both these challenges. In contrast to state-of-the-art causal discovery methods that model the problem using discrete-time Dynamic Bayesian networks, our formulation is grounded in Difference-based causal models, which allow milder assumptions for modeling the continuous nature of the system. CaDYT leverages exact Gaussian Process inference for modeling the continuous-time dynamics which is more aligned with the underlying dynamical process. We propose a practical instantiation that identifies the causal structure via a greedy search guided by the Algorithmic Markov Condition and Minimum Description Length principle. Our experiments show that CaDYT outperforms state-of-the-art methods on both regularly and irregularly-sampled data, discovering causal networks closer to the true underlying dynamics.},\n  title = {Causal Structure Learning for Dynamical Systems with Theoretical Score Analysis},\n  url = {https://ojs.aaai.org/index.php/AAAI/article/view/40999},\n  year = {2026}\n}",
+    "bibtex": "@inproceedings{tagliapietraensinger2026causal,\n  author = {Nicholas Tagliapietra and Katharina Ensinger and Christoph Zimmer and Osman Mian},\n  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},\n  note = {Real world systems evolve in continuous-time according to their underlying causal relationships, yet their dynamics are often unknown. Existing approaches to learning such dynamics typically either discretize time—leading to poor performance on irregularly sampled data—or ignore the underlying causality. We propose CaDYT, a novel method for causal discovery on dynamical systems addressing both these challenges. In contrast to state-of-the-art causal discovery methods that model the problem using discrete-time Dynamic Bayesian networks, our formulation is grounded in Difference-based causal models, which allow milder assumptions for modeling the continuous nature of the system. CaDYT leverages exact Gaussian Process inference for modeling the continuous-time dynamics which is more aligned with the underlying dynamical process. We propose a practical instantiation that identifies the causal structure via a greedy search guided by the Algorithmic Markov Condition and Minimum Description Length principle. Our experiments show that CaDYT outperforms state-of-the-art methods on both regularly and irregularly-sampled data, discovering causal networks closer to the true underlying dynamics.},\n  title = {Causal Structure Learning for Dynamical Systems with Theoretical Score Analysis},\n  url = {https://ojs.aaai.org/index.php/AAAI/article/view/40999},\n  year = {2026}\n}",
     "position": 1
   },
   {
     "cite": "xuantagliapietra2026orca",
     "title": "ORCA: An End-to-End Interactive Copilot for Optimized Root Cause Analysis",
     "authors": [
-      "Xuan, Phi Nguyen",
-      "Tagliapietra, Nicholas",
-      "Halilaj, Lavdim",
-      "Kersting, Kristian",
-      "Luettin, Juergen"
+      "Phi Nguyen Xuan",
+      "Nicholas Tagliapietra",
+      "Lavdim Halilaj",
+      "Kristian Kersting",
+      "Juergen Luettin"
     ],
     "year": "2026",
     "yearDisplay": "2026",
@@ -87,17 +87,17 @@
     "image": "./images/aiml2020small.png",
     "topics": [],
     "topicsNormalized": [],
-    "bibtex": "@inproceedings{xuantagliapietra2026orca,\n  author = {Xuan, Phi Nguyen and Tagliapietra, Nicholas and Halilaj, Lavdim and Kersting, Kristian and Luettin, Juergen},\n  booktitle = {2nd Causal Neuro-symbolic Artificial Intelligence (Causal NeSy) Workshop},\n  note = {Causal analysis is a crucial task in many domains, including manufacturing, social science, and medicine. However, despite recent progress, the conceptual and methodological complexity of causal methods makes them largely inaccessible to domain experts. This gap prevents experts from leveraging these advances and hinders researchers who lack access to real-world data for validation. To bridge this divide, we introduce ORCA, a copilot for end-to-end causal analysis. ORCA orchestrates agents to understand the user's goals and guide them through the most appropriate causal analysis workflow, from fully automatic to highly user-guided execution. It features causal discovery, causal effect estimation, explainability and Root-Cause-Analysis (RCA). ORCA evaluates and compares performance, generates key metrics and diagrams, and generates insights through structured reports. We highlight its effectiveness across several real-world use-cases.},\n  title = {ORCA: An End-to-End Interactive Copilot for Optimized Root Cause Analysis},\n  url = {https://arxiv.org/abs/2605.27022},\n  year = {2026}\n}",
+    "bibtex": "@inproceedings{xuantagliapietra2026orca,\n  author = {Phi Nguyen Xuan and Nicholas Tagliapietra and Lavdim Halilaj and Kristian Kersting and Juergen Luettin},\n  booktitle = {2nd Causal Neuro-symbolic Artificial Intelligence (Causal NeSy) Workshop},\n  note = {Causal analysis is a crucial task in many domains, including manufacturing, social science, and medicine. However, despite recent progress, the conceptual and methodological complexity of causal methods makes them largely inaccessible to domain experts. This gap prevents experts from leveraging these advances and hinders researchers who lack access to real-world data for validation. To bridge this divide, we introduce ORCA, a copilot for end-to-end causal analysis. ORCA orchestrates agents to understand the user's goals and guide them through the most appropriate causal analysis workflow, from fully automatic to highly user-guided execution. It features causal discovery, causal effect estimation, explainability and Root-Cause-Analysis (RCA). ORCA evaluates and compares performance, generates key metrics and diagrams, and generates insights through structured reports. We highlight its effectiveness across several real-world use-cases.},\n  title = {ORCA: An End-to-End Interactive Copilot for Optimized Root Cause Analysis},\n  url = {https://arxiv.org/abs/2605.27022},\n  year = {2026}\n}",
     "position": 2
   },
   {
     "cite": "ensingertagliapietra2024exact",
     "title": "Exact Inference for Continuous-Time Gaussian Process Dynamics",
     "authors": [
-      "Ensinger, Katharina",
-      "Tagliapietra, Nicholas",
-      "Ziesche, Sebastian",
-      "Trimpe, Sebastian"
+      "Katharina Ensinger",
+      "Nicholas Tagliapietra",
+      "Sebastian Ziesche",
+      "Sebastian Trimpe"
     ],
     "year": "2024",
     "yearDisplay": "2024",
@@ -116,19 +116,19 @@
     "image": "./images/aiml2020small.png",
     "topics": [],
     "topicsNormalized": [],
-    "bibtex": "@inproceedings{ensingertagliapietra2024exact,\n  author = {Ensinger, Katharina and Tagliapietra, Nicholas and Ziesche, Sebastian and Trimpe, Sebastian},\n  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},\n  note = {Many physical systems can be described as a continuous-time dynamical system. In practice, the true system is often unknown and has to be learned from measurement data. Since data is typically collected in discrete time, e.g. by sensors, most methods in Gaussian process (GP) dynamics model learning are trained on one-step ahead predictions. While this scheme is mathematically tempting, it can become problematic in several scenarios, e.g. if measurements are provided at irregularly-sampled time steps or physical system properties have to be conserved. Thus, we aim for a GP model of the true continuous-time dynamics. We tackle this task by leveraging higher-order numerical integrators. These integrators provide the necessary tools to discretize dynamical systems with arbitrary accuracy. However, most higher-order integrators require dynamics evaluations at intermediate time steps, making exact GP inference intractable. In previous work, this problem is often addressed by approximate inference techniques. However, exact GP inference is preferable in many scenarios, e.g. due to its mathematical guarantees. In order to enable direct inference, we propose to leverage multistep and Taylor integrators. We demonstrate how exact inference schemes can be derived for these types of integrators. Further, we derive tailored sampling schemes that allow one to draw consistent dynamics functions from the posterior. The learned model can thus be integrated with arbitrary integrators, just like a standard dynamical system. We show empirically and theoretically that our approach yields an accurate representation of the continuous-time system.},\n  title = {Exact Inference for Continuous-Time Gaussian Process Dynamics},\n  url = {https://ojs.aaai.org/index.php/AAAI/article/view/29074},\n  year = {2024}\n}",
+    "bibtex": "@inproceedings{ensingertagliapietra2024exact,\n  author = {Katharina Ensinger and Nicholas Tagliapietra and Sebastian Ziesche and Sebastian Trimpe},\n  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},\n  note = {Many physical systems can be described as a continuous-time dynamical system. In practice, the true system is often unknown and has to be learned from measurement data. Since data is typically collected in discrete time, e.g. by sensors, most methods in Gaussian process (GP) dynamics model learning are trained on one-step ahead predictions. While this scheme is mathematically tempting, it can become problematic in several scenarios, e.g. if measurements are provided at irregularly-sampled time steps or physical system properties have to be conserved. Thus, we aim for a GP model of the true continuous-time dynamics. We tackle this task by leveraging higher-order numerical integrators. These integrators provide the necessary tools to discretize dynamical systems with arbitrary accuracy. However, most higher-order integrators require dynamics evaluations at intermediate time steps, making exact GP inference intractable. In previous work, this problem is often addressed by approximate inference techniques. However, exact GP inference is preferable in many scenarios, e.g. due to its mathematical guarantees. In order to enable direct inference, we propose to leverage multistep and Taylor integrators. We demonstrate how exact inference schemes can be derived for these types of integrators. Further, we derive tailored sampling schemes that allow one to draw consistent dynamics functions from the posterior. The learned model can thus be integrated with arbitrary integrators, just like a standard dynamical system. We show empirically and theoretically that our approach yields an accurate representation of the continuous-time system.},\n  title = {Exact Inference for Continuous-Time Gaussian Process Dynamics},\n  url = {https://ojs.aaai.org/index.php/AAAI/article/view/29074},\n  year = {2024}\n}",
     "position": 3
   },
   {
     "cite": "tagliapietramarchioni2026causalsteward",
     "title": "CausalSteward: An Agentic Divide-Conquer-Combine Copilot for Causal Discovery",
     "authors": [
-      "Tagliapietra, Nicholas",
-      "Marchioni, Gian Lorenzo",
-      "Willig, Moritz",
-      "Luettin, Juergen",
-      "Halilaj, Lavdim",
-      "Kersting, Kristian"
+      "Nicholas Tagliapietra",
+      "Gian Lorenzo Marchioni",
+      "Moritz Willig",
+      "Juergen Luettin",
+      "Lavdim Halilaj",
+      "Kristian Kersting"
     ],
     "year": "2026",
     "yearDisplay": "2026",
@@ -147,18 +147,18 @@
     "image": "./images/aiml2020small.png",
     "topics": [],
     "topicsNormalized": [],
-    "bibtex": "@article{tagliapietramarchioni2026causalsteward,\n  author = {Tagliapietra, Nicholas and Marchioni, Gian Lorenzo and Willig, Moritz and Luettin, Juergen and Halilaj, Lavdim and Kersting, Kristian},\n  journal = {arXiv preprint arXiv:2607.01936},\n  note = {Learning causal models from high-dimensional data is a significant challenge, particularly in real-world settings where violations of core assumptions lead to causal identifiability issues. Although massive amounts of prior knowledge are available, and contain valuable causal information, effectively integrating this knowledge into the causal discovery process remains an open problem. We introduce CausalSteward (CaST), a novel human-in-the-loop framework for interactively assembling large causal models. CausalSteward is a multi-agent collaborative system that tackles high-dimensional causality through a divide-and-conquer approach where large clusters of variables are iteratively partitioned and then separately analyzed. Our framework fuses prior knowledge with a data-driven approach by using tailored tools such as retrieval augmented generation and conditional independence tests. Finally, we use this work to examine the capabilities and limitations of causal reasoning in multi-agent frameworks, and how the human-in-the-loop can contribute to accurate and trustworthy results.},\n  title = {CausalSteward: An Agentic Divide-Conquer-Combine Copilot for Causal Discovery},\n  url = {https://arxiv.org/abs/2607.01936},\n  year = {2026}\n}",
+    "bibtex": "@article{tagliapietramarchioni2026causalsteward,\n  author = {Nicholas Tagliapietra and Gian Lorenzo Marchioni and Moritz Willig and Juergen Luettin and Lavdim Halilaj and Kristian Kersting},\n  journal = {arXiv preprint arXiv:2607.01936},\n  note = {Learning causal models from high-dimensional data is a significant challenge, particularly in real-world settings where violations of core assumptions lead to causal identifiability issues. Although massive amounts of prior knowledge are available, and contain valuable causal information, effectively integrating this knowledge into the causal discovery process remains an open problem. We introduce CausalSteward (CaST), a novel human-in-the-loop framework for interactively assembling large causal models. CausalSteward is a multi-agent collaborative system that tackles high-dimensional causality through a divide-and-conquer approach where large clusters of variables are iteratively partitioned and then separately analyzed. Our framework fuses prior knowledge with a data-driven approach by using tailored tools such as retrieval augmented generation and conditional independence tests. Finally, we use this work to examine the capabilities and limitations of causal reasoning in multi-agent frameworks, and how the human-in-the-loop can contribute to accurate and trustworthy results.},\n  title = {CausalSteward: An Agentic Divide-Conquer-Combine Copilot for Causal Discovery},\n  url = {https://arxiv.org/abs/2607.01936},\n  year = {2026}\n}",
     "position": 4
   },
   {
     "cite": "lintagliapietra2026stablerca",
     "title": "StableRCA: Robust Graph-Agnostic Mechanism-Level Root Cause Analysis",
     "authors": [
-      "Lin, Xiaoyu",
-      "Tagliapietra, Nicholas",
-      "Li, Kehan",
-      "Halilaj, Lavdim",
-      "Luettin, Juergen"
+      "Xiaoyu Lin",
+      "Nicholas Tagliapietra",
+      "Kehan Li",
+      "Lavdim Halilaj",
+      "Juergen Luettin"
     ],
     "year": "2026",
     "yearDisplay": "2026",
@@ -177,19 +177,19 @@
     "image": "./images/aiml2020small.png",
     "topics": [],
     "topicsNormalized": [],
-    "bibtex": "@article{lintagliapietra2026stablerca,\n  author = {Lin, Xiaoyu and Tagliapietra, Nicholas and Li, Kehan and Halilaj, Lavdim and Luettin, Juergen},\n  journal = {arXiv preprint arXiv:2606.05636},\n  note = {Root-Cause Analysis (RCA) seeks to identify the variables responsible for abnormal system behavior in complex domains such as manufacturing, cloud computing, and healthcare. Existing approaches face a critical bottleneck: graph-based causal methods can identify intervention targets but typically require a known or accurately estimated causal graph, while graph-free statistical methods either localize marginal anomalies rather than structural causes, or rely on restrictive assumptions about graph structure or functional form. We propose StableRCA, a local mechanism-level RCA framework that avoids global graph discovery by estimating local Markov boundaries and detecting conditional distribution shifts within them. Leveraging the Independent Causal Mechanism principle, we show that intervention targets can be identified with probability converging exponentially in sample size under faithful Markov boundary recovery and non-degenerate mechanism shifts. Experiments on synthetic benchmarks and five real-world datasets demonstrate that StableRCA is robust to graph misspecification, effective under multiple intervention targets, scalable to large systems, and reliable across diverse application domains. Code is available at: https://anonymous.4open.science/r/StableRCA-E362},\n  title = {StableRCA: Robust Graph-Agnostic Mechanism-Level Root Cause Analysis},\n  url = {https://arxiv.org/abs/2606.05636},\n  year = {2026}\n}",
+    "bibtex": "@article{lintagliapietra2026stablerca,\n  author = {Xiaoyu Lin and Nicholas Tagliapietra and Kehan Li and Lavdim Halilaj and Juergen Luettin},\n  journal = {arXiv preprint arXiv:2606.05636},\n  note = {Root-Cause Analysis (RCA) seeks to identify the variables responsible for abnormal system behavior in complex domains such as manufacturing, cloud computing, and healthcare. Existing approaches face a critical bottleneck: graph-based causal methods can identify intervention targets but typically require a known or accurately estimated causal graph, while graph-free statistical methods either localize marginal anomalies rather than structural causes, or rely on restrictive assumptions about graph structure or functional form. We propose StableRCA, a local mechanism-level RCA framework that avoids global graph discovery by estimating local Markov boundaries and detecting conditional distribution shifts within them. Leveraging the Independent Causal Mechanism principle, we show that intervention targets can be identified with probability converging exponentially in sample size under faithful Markov boundary recovery and non-degenerate mechanism shifts. Experiments on synthetic benchmarks and five real-world datasets demonstrate that StableRCA is robust to graph misspecification, effective under multiple intervention targets, scalable to large systems, and reliable across diverse application domains. Code is available at: https://anonymous.4open.science/r/StableRCA-E362},\n  title = {StableRCA: Robust Graph-Agnostic Mechanism-Level Root Cause Analysis},\n  url = {https://arxiv.org/abs/2606.05636},\n  year = {2026}\n}",
     "position": 5
   },
   {
     "cite": "tagliapietraluettin2025causalman",
     "title": "CausalMan: A Physics-Based Simulator for Large-Scale Causality",
     "authors": [
-      "Tagliapietra, Nicholas",
-      "Luettin, Juergen",
-      "Halilaj, Lavdim",
-      "Willig, Moritz",
-      "Pychynski, Tim",
-      "Kersting, Kristian"
+      "Nicholas Tagliapietra",
+      "Juergen Luettin",
+      "Lavdim Halilaj",
+      "Moritz Willig",
+      "Tim Pychynski",
+      "Kristian Kersting"
     ],
     "year": "2025",
     "yearDisplay": "2025",
@@ -208,7 +208,7 @@
     "image": "./images/aiml2020small.png",
     "topics": [],
     "topicsNormalized": [],
-    "bibtex": "@article{tagliapietraluettin2025causalman,\n  author = {Tagliapietra, Nicholas and Luettin, Juergen and Halilaj, Lavdim and Willig, Moritz and Pychynski, Tim and Kersting, Kristian},\n  journal = {arXiv preprint arXiv:2502.12707},\n  note = {The absence of realistic causal models with known data-generating processes complicates fair benchmarking of causal methods. We introduce CausalMan, a large-scale simulator modeled after a real-world manufacturing production line assembling magnetic valves and hydraulic units, developed in close collaboration with domain experts. It features a diverse range of linear and non-linear mechanisms, hybrid data types, conditional dependencies, and causal insufficiency, along with challenging-to-predict behaviors such as discrete mode changes. We derive two large benchmark datasets from the simulator and use them to evaluate a representative set of causal inference and causal discovery methods, finding that most struggle to produce accurate estimates or accurate graphs at this scale, and analyze significant differences in their performance and computational tractability.},\n  title = {CausalMan: A Physics-Based Simulator for Large-Scale Causality},\n  url = {https://arxiv.org/abs/2502.12707},\n  year = {2025}\n}",
+    "bibtex": "@article{tagliapietraluettin2025causalman,\n  author = {Nicholas Tagliapietra and Juergen Luettin and Lavdim Halilaj and Moritz Willig and Tim Pychynski and Kristian Kersting},\n  journal = {arXiv preprint arXiv:2502.12707},\n  note = {The absence of realistic causal models with known data-generating processes complicates fair benchmarking of causal methods. We introduce CausalMan, a large-scale simulator modeled after a real-world manufacturing production line assembling magnetic valves and hydraulic units, developed in close collaboration with domain experts. It features a diverse range of linear and non-linear mechanisms, hybrid data types, conditional dependencies, and causal insufficiency, along with challenging-to-predict behaviors such as discrete mode changes. We derive two large benchmark datasets from the simulator and use them to evaluate a representative set of causal inference and causal discovery methods, finding that most struggle to produce accurate estimates or accurate graphs at this scale, and analyze significant differences in their performance and computational tractability.},\n  title = {CausalMan: A Physics-Based Simulator for Large-Scale Causality},\n  url = {https://arxiv.org/abs/2502.12707},\n  year = {2025}\n}",
     "position": 6
   },
   {
